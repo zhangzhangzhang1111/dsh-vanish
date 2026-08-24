@@ -1,12 +1,14 @@
 # dsh-vanish
 
+English | [中文](README.zh.md)
+
 Installable Vanish workspace plugin for DeepSeek Harness. It adds:
 
 - a Vanish enable/disable card under **Settings → Plugins → Plugin configuration**;
 - a **Vanish settings** section with a protected `VANISH_MCP_TOKEN` field;
 - conversation browsing, fuzzy search, complete paginated session loading, and configurable refresh;
-- DeepSeek chat and daily summaries with model and mode selection;
-- immediate reconnection after the Vanish credential changes.
+- DeepSeek chat and Markdown-formatted daily summaries with model and mode selection;
+- immediate reconnection after the Vanish credential changes;
 - compatibility with Vanish conversations whose display name is missing.
 
 ## Install
