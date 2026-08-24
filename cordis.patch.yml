@@ -1,0 +1,7 @@
+# Installable Vanish integration for a DeepSeek Harness Web profile.
+- insert:
+    - id: vanish
+      name: dsh-vanish
+      config:
+        mcpUrl: http://127.0.0.1:17477/mcp
+        tokenRef: VANISH_MCP_TOKEN
