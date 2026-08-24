@@ -7,6 +7,7 @@ Installable Vanish workspace plugin for DeepSeek Harness. It adds:
 - conversation browsing, fuzzy search, complete paginated session loading, and configurable refresh;
 - DeepSeek chat and daily summaries with model and mode selection;
 - immediate reconnection after the Vanish credential changes.
+- compatibility with Vanish conversations whose display name is missing.
 
 ## Install
 
